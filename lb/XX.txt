@@ -6,7 +6,7 @@
 "logo":"https://raw.githubusercontent.com/beyonder588/wen/main/wen.gif",
 
 //欧哥：    https://双龙.v.nxog.top/m/     //
-"spider":"https://raw.githubusercontent.com/beyonder588/wen/main/wen.jpg",
+"spider":"https://raw.githubusercontent.com/beyonder588/wen/main/wen.jar",
 
 
 
@@ -19,7 +19,7 @@ sites:[
 {key:'OK资源',name:'OK',type:1,api:'https://api.okzyw.net/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1},
 {key:'母鸡资源',name:'母鸡',type:1,api:'https://mujiziyuan00.com/api.php/provide/vod/',searchable:1,quickSearch:1,filterable:1},
 {key:'360资源',name:'360',type:1,api:'https://360zyzz.com/api.php/provide/vod',searchable:1,quickSearch:1,filterable:1},
-{key:'芒果资源',name:'芒果',type:1,api:'https://caiji.mgzyapi.com/api.php/provide/vod/at/xml/',searchable:1,quickSearch:1,filterable:1},
+{key:'好看资源',name:'好看',type:1,api:'https://hkzyw.com/api.php/provide/vod/',searchable:1,quickSearch:1,filterable:1},
 {key:'豪华资源',name:'豪华',type:1,api:'https://hhzyapi.com/api.php/provide/vod/',searchable:1,changeable:1},
 {key:'非凡资源',name:'非凡',type:1,api:'https://cj.ffzyapi.com/api.php/provide/vod/',searchable:1,changeable:1},
 {key:'量子资源',name:'量子',type:1,api:'https://cj.lziapi.com/api.php/provide/vod/',searchable:1,changeable:1,filterable:1},
@@ -31,20 +31,21 @@ sites:[
 {key:'U酷资源',name:'U酷',type:1,api:'https://api.ukuapi88.com/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1},
 {key:'百度资源',name:'百度',type:1,api:'https://api.apibdzy.com/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1},
 {key:'天涯资源',name:'天涯',type:1,api:'https://tyyszyapi.com/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1},
-{key:'豆瓣',name:'豆瓣',type:1,api:'https://caiji.dbzy5.com/api.php/provide/vod/at/josn/',searchable:1,quickSearch:1,filterable:1},
+{key:'豆瓣资源',name:'豆瓣',type:1,api:'https://caiji.dbzy5.com/api.php/provide/vod/at/josn/',searchable:1,quickSearch:1,filterable:1},
 {key:'大众资源',name:'大众',type:1,api:'https://cdn.dzzyapi.com/api.php/provide/art/?ac=list',searchable:1,quickSearch:1,filterable:1},
 {key:'虎牙资源',name:'虎牙',type:1,api:'https://www.huyaapi.com/api.php/provide/vod/at/json',searchable:1,quickSearch:1,filterable:1},
 {key:'无水印资源',name:'水印',type:1,api:'https://api.wsyzy.net/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1},
 
 
-{"key":"电影港","name":"影港磁","type":3,"api":"csp_XYQHiker","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/XYQHiker/电影港.json","playerType": "1","timeout":60},
-{"key":"迅雷吧","name":"迅雷磁","type":3,"api":"csp_Xunlei8","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://xunlei8.me","playerType": "1","timeout":60},
-{"key":"New6v","name":"6V磁","type":3,"api":"csp_New6v","searchable":1,"quickSearch":1,"filterable":1,"ext":"https://www.xb6v.com","playerType": "1","timeout":60},
+{"key":"dyg","name":"影港磁","type":3,"api":"csp_HBDianYingGCAT","style":{"type":"rect","ratio":0.75}，"timeout":30},
+{{"key":"meijumi","name":"美剧|磁力","type":3,"api":"csp_HBMeijuMiCAT","style":{"type":"rect","ratio":0.75}，"timeout":30},
+{"key":"磁力","name":"6V磁","type":3,"api":"csp_Xb6vCAT","ext":"0"，"timeout":30},
 
 
-{"key":"荐片","name":"荐片聚合","api":"csp_JianPian","type":3},
-{"key":"爱看机器人","name":"爱看聚合","type":3,"api":"csp_Ikanbot","searchable":1,"quickSearch":1,"filterable":1},
-{key:'飘零资源',name:'飘零聚合',type:1,api:'https://p2100.net/api.php/provide/vod/at/json',searchable:1,quickSearch:1,filterable:1},
+{"key":"jianpian","name":"荐片","type":3,"api":"csp_JianpianCAT","ext":"https://zxfmj.com/"},
+{"key":"ikanbot","name":"爱看","type":3,"api":"csp_HBIkanBotCAT"},
+
+
 
 
 
@@ -52,7 +53,7 @@ sites:[
 
 
 
-{key:'看看资源',name:'❤看看',type:1,api:'https://f-1.cc/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1},
+{key:'维密资源',name:'❤维密',type:1,api:'https://api.weimizy.com/api.php/provide/vod/',searchable:1,quickSearch:1,filterable:1},
 {key:'黑料资源',name:'❤黑料',type:1,api:'https://www.heiliaozyapi.com/api.php/provide/vod/',searchable:1,quickSearch:1,filterable:1},
 {key:'大奶资源',name:'❤大奶',type:1,api:'https://apidanaizi.com/api.php/provide/vod/',searchable:1,quickSearch:1,filterable:1},
 {key:'滴滴资源',name:'❤滴滴',type:1,api:'https://api.ddapi.cc/api.php/provide/vod/',searchable:1,quickSearch:1,filterable:1},
@@ -74,5 +75,4 @@ sites:[
 {key:'鲨鱼资源',name:'❤鲨鱼',type:1,api:'https://www.shayuzy.com/api.php/provide/vod/',searchable:1,quickSearch:1,filterable:1}
 
 ]
-
 }
