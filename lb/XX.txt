@@ -37,9 +37,9 @@ sites:[
 {key:'无水印资源',name:'水印',type:1,api:'https://api.wsyzy.net/api.php/provide/vod/?ac=list',searchable:1,quickSearch:1,filterable:1},
 
 
-//{"key":"dyg","name":"影港磁","type":3,"api":"csp_HBDianYingGCAT","style":{"type":"rect","ratio":0.75}},
-//{"key":"meijumi","name":"美剧|磁力","type":3,"api":"csp_HBMeijuMiCAT","style":{"type":"rect","ratio":0.75}},
-//{"key":"磁力","name":"6V磁","type":3,"api":"csp_Xb6vCAT","ext":"0"},
+{"key":"dyg","name":"影港磁","type":3,"api":"csp_HBDianYingGCAT","style":{"type":"rect","ratio":0.75}},
+{"key":"meijumi","name":"美剧|磁力","type":3,"api":"csp_HBMeijuMiCAT","style":{"type":"rect","ratio":0.75}},
+{"key":"磁力","name":"6V磁","type":3,"api":"csp_Xb6vCAT","ext":"0"},
 
 
 {"key":"jianpian","name":"荐片","type":3,"api":"csp_JianpianCAT","ext":"https://zxfmj.com/"},
