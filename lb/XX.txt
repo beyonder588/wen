@@ -38,7 +38,7 @@ sites:[
 
 
 {"key":"dyg","name":"影港磁","type":3,"api":"csp_HBDianYingGCAT","style":{"type":"rect","ratio":0.75}},
-{"key":"meijumi","name":"美剧|磁力","type":3,"api":"csp_HBMeijuMiCAT","style":{"type":"rect","ratio":0.75}},
+{"key":"meijumi","name":"美剧磁","type":3,"api":"csp_HBMeijuMiCAT","style":{"type":"rect","ratio":0.75}},
 {"key":"磁力","name":"6V磁","type":3,"api":"csp_Xb6vCAT","ext":"0"},
 
 
